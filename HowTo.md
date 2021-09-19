@@ -43,8 +43,8 @@ _Where:_
 _Where:_
 * -0 means deauthentication
 * Number of deauths to send (you can send multiple if you wish); 0 means send them continuously
-* a is the MAC address of the access point
-* c is the MAC address of the client to deauthenticate; if this is omitted then all clients are deauthenticated
+* -a is the MAC address of the access point
+* -c is the MAC address of the client to deauthenticate; if this is omitted then all clients are deauthenticated
 * wlan0mon is the interface name
 
 
