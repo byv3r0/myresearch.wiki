@@ -6,6 +6,7 @@ _Note: This HowTo was created to be used in Kali Linux so we assume no liability
 
 
 **PASO 1:** Poner modo promiscuo la interfaz wireless 
+
 _Manera #1_ Digite estos comandos:
 > sudo ifconfig wlan0 down
 > sudo ifconfig wlan0 mode monitor
@@ -48,7 +49,7 @@ _Where:_
 * wlan0mon is the interface name
 
 
-**#PASO 5:** Usar aircrack para descifrar el PSK de WPA
+**#PASO 5:** Usar aircrack para descifrar el PSK de WPA si hemos usado la manera #2 del paso 3
 > aircrack-ng -w rockyou.txt captureone-01.cap
 
 
@@ -57,4 +58,4 @@ _Where:_
 1. Para descifrar los paquetes capturados.
 > sudo airdecap-ng -e 'the ssid' -p passphrase  tkip.cap
 
-2. Para generar un evil twin se usa airbase-ng
+2. Para generar un evil twin se usa el suite airbase-ng
