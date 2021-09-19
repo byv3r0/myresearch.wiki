@@ -7,21 +7,26 @@ _Note: This HowTo was created to be used in Kali Linux so we assume no liability
 
 #### PASO 1: Poner modo promiscuo la interfaz wireless 
 _Manera #1_ Siga estos pasos:
-* sudo ifconfig wlan0 down
-* sudo ifconfig wlan0 mode monitor
-* sudo ifconfig wlan0 up
+> * sudo ifconfig wlan0 down
+> * sudo ifconfig wlan0 mode monitor
+> * sudo ifconfig wlan0 up
 
 _Manera #2_ Siga estos pasos:
-* sudo wlan0 down
-* sudo airm# on-ng start wlan0
-* airmon-ng check kill (this will check and kill off processes that might interfere with the aircrack-ng suite.)
+> * sudo wlan0 down
+> * sudo airm# on-ng start wlan0
+> * airmon-ng check kill (this will check and kill off processes that might interfere with the aircrack-ng suite.)
 
 
 #PASO 2: Reconocer las redes disponibles
-sudo airodump-ng wlan0mon
 
+Digite el comando
+> * sudo airodump-ng wlan0mon
 
-#PASO 3: Escuchar por wlan0 el tráfico del AP y ver los dispositivos conectados [ -bssid MAC del ssid de la red; -c canal de esta]
+#PASO 3: Escuchar por wlan0 el tráfico del AP y ver los dispositivos conectados 
+
+_Terminología importante:_
+* -bssid MAC del ssid de la red
+* -c canal de esta
 
 sudo airodump-ng --channel 2 --bssid 58:EF:68:A3:E3:D3 --write psk wlan0mon
 
